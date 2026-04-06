@@ -1,35 +1,32 @@
-# HealthConnect – Mini Healthcare Support App
+# Mini Healthcare Support Web App
 
-## Description
-A simple healthcare support web application that allows users to submit symptoms and receive automated suggestions.
+## 💡 Project Overview
+This project is a simple healthcare support web app designed for NGOs to provide basic guidance to users.
 
-## Features
-- Patient support form  
-- AI-based symptom analysis  
-- Urgency prediction  
-- FAQ chatbot  
+## 🛠 Tech Stack
+- HTML
+- CSS
+- JavaScript
 
-## Tech Stack
-- HTML  
-- CSS  
-- JavaScript  
+## 🤖 AI / Automation Idea
+The app includes a simple rule-based AI system:
+- Chatbot for FAQs
+- Auto-response based on symptoms input
+- Suggests basic medical advice using keyword detection
 
-## AI / Automation Idea
-The application uses a rule-based system to:
-- Analyze user symptoms  
-- Generate a summary  
-- Provide automated healthcare suggestions  
-- Predict urgency level  
+## 🧠 Features
+- Patient registration form
+- Symptom-based suggestion system
+- Health FAQ chatbot
+- Basic urgency level detection
 
-This simulates an AI agent by making decisions based on user input.
+## 🌐 Live Demo
+https://healthconnect-app-opal.vercel.app
 
-## NGO Use Case
-- Helps collect patient data digitally  
-- Provides basic health guidance  
-- Assists volunteers in remote healthcare support  
+## 📌 Use Case for NGO
+- Helps users get quick health guidance
+- Reduces workload on volunteers
+- Provides initial support before consulting a doctor
 
-## Live Link
-(Insert your Vercel link here)
-
-## GitHub Link
-(Insert your repository link here)
+## ⚠️ Note
+This is not a medical diagnosis tool. It only provides basic suggestions.
